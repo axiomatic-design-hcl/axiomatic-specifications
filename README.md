@@ -33,6 +33,12 @@ make diagram
 
 Output HTML files are written to `build/` (add `build/` to local ignore or remove generated output before committing).
 
+## Specifications
+
+| Directory | Source | Status |
+|---|---|---|
+| [`specs/eu-gdpr/`](specs/eu-gdpr/README.md) | [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) | Reference `.ad.hcl` (`source` profile, no PVs) |
+
 ## Repository layout
 
 | Path | Contents |
